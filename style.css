@@ -1,0 +1,38 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+    body{
+        background-image: url(cake.jpg);
+        background-repeat: no-repeat;
+        background-size: 800px 600px;
+    }
+    #text1{
+        color: rgb(132, 121, 61);
+        font-size: 50px;
+        margin-top: 50px;
+        margin-left: 60px;
+        margin-right: 60px;
+    }
+    #text2{
+        color: rosybrown;
+        font-size: 50px;
+        margin-left: 60px;
+        margin-right: 60px;
+    }
+    button{
+        height: 45px;
+        width: 45px;
+        background-color: aliceblue;
+        border-radius: 45px;
+    }
+    button a{
+        color: grey;
+        font-size: 10px;
+        text-decoration: none;
+        font-weight: bold;
+    }       
+    button:hover{
+        background-color:
+    }
+    

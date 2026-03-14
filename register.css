@@ -1,0 +1,31 @@
+body{
+    background-image: url(cake1.jpg);
+    background-repeat: no-repeat;
+    background-size: 1650px 800px;
+}
+form{
+    width: 400px;
+    margin-right: 450px;
+    margin-top: 30px;
+    background-color: none;
+}
+h1{
+    color: antiquewhite;
+    text-align: center;
+}
+label{
+    color: whitesmoke;
+    font-size: 25px;
+    font-weight: bold;
+}
+input{
+    height: 50px;
+    width: 250px;
+}
+button{
+    height: 30px;
+    width: 130px;
+    background-color: none;
+    border-radius: 25px;
+    color: gray;
+}
